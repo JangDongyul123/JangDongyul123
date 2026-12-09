@@ -6,12 +6,7 @@
 ### 🚀 Full-Cycle Engineer · AI · Web · Mobile · Cloud
  
 **AI 연구와 실용적인 소프트웨어 개발을 연결합니다.**  
-*Bridging AI research and real-world software engineering.*
- 
-> 포기란 배추 셀 때 하는 말이다. 🥬
- 
 ---
- 
 ## ✨ At a Glance
  
 | 🏆 수상 | 📄 논문 | 💼 경력 | 💰 성과 | 📜 자격증 |
@@ -136,7 +131,7 @@ TensorFlow/Keras 수업 필기와 실습 기록 — 신경망 기초 → 회귀�
  
 ---
  
-## 📊 GitHub & Algorithm
+## 📊 Algorithm
  
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JangDongyul123&layout=compact&theme=tokyonight)
  
