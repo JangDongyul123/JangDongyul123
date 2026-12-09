@@ -8,14 +8,6 @@
 **AI 연구와 실용적인 소프트웨어 개발을 연결합니다.**  
 *Bridging AI research and real-world software engineering.*
  
-[![IEEE Big Data Cup 2026](https://img.shields.io/badge/🏆%20IEEE%20Big%20Data%20Cup%202026-7th%20of%20288%20teams-0A66C2?style=for-the-badge)](https://github.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026)
-![IEEE BigData 2026](https://img.shields.io/badge/📄%20IEEE%20BigData%202026-Single--author%20Paper-00629B?style=for-the-badge)
-![Experience](https://img.shields.io/badge/💼%20Industry-~3%20yrs-555?style=for-the-badge)
- 
-[![Velog](https://img.shields.io/badge/Velog-AI%20Engineering%20Notes-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@wordi/series/AI-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81-%ED%95%99%EC%8A%B5%EB%85%B8%ED%8A%B8)
-[![CarbonGlobe](https://img.shields.io/badge/GitHub-CarbonGlobe%20Solution-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026)
-[![Study](https://img.shields.io/badge/GitHub-TensorFlow%20%C2%B7%20Keras%20Study-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/JangDongyul123/furiosa-tensorflow-keras)
- 
 > 포기란 배추 셀 때 하는 말이다. 🥬
  
 ---
@@ -82,10 +74,6 @@
 ---
  
 ## 📜 Certifications
- 
-[![AWS SAA](https://img.shields.io/badge/AWS%20Certified-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](#-certifications)
-![정보처리기사](https://img.shields.io/badge/정보처리기사-Engineer%20Information%20Processing-2E7D32?style=for-the-badge)
-![SQLD](https://img.shields.io/badge/SQLD-SQL%20Developer-1565C0?style=for-the-badge)
  
 | 🎖️ 자격증 | 📅 취득 |
 |---|:---:|
