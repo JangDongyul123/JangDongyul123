@@ -33,10 +33,12 @@
 
 ### 🥇 IEEE Big Data Cup 2026 — CarbonGlobe AI Emulation Challenge
 
-> **Solo participant · Official final rank 7th of 288 teams**
+> **Solo participant · [Official final rank](https://github.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026/blob/main/docs/CarbonGlobe_Final_Results_2026.pdf) 7th of 288 teams**
 
 - Owned the **entire pipeline end to end — model design, training, evaluation, and inference** — for long-horizon forest emulation
 - 📂 Solution repository: [CarbonGlobe-IEEE-BigDataCup-2026](https://github.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026) *(reproduction code and checkpoints being prepared for release)*
+
+![Dongyul Jang — 2026 IEEE Big Data Cup AI Emulation Challenge, Top-8 Winner](https://raw.githubusercontent.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026/main/docs/IEEE_Big_Data_Cup_2026_Top8_Dongyul_Jang.png)
 
 ### 📄 IEEE BigData 2026 — Single-author Paper
 
