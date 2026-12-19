@@ -11,16 +11,16 @@
  
 | 🏆 수상 | 📄 논문 | 💼 경력 | 💰 성과 | 📜 자격증 |
 |:---:|:---:|:---:|:---:|:---:|
-| **288팀 중 7위** | **단독저자 채택** | **실무 약 3년** | **약 430만 원 절감** | **3종 보유** |
+| **Top-8 Winner** (7위) | **단독저자 채택** | **실무 약 3년** | **약 430만 원 절감** | **3종 보유** |
 | IEEE Big Data Cup 2026 | IEEE BigData 2026 | 웹·모바일·클라우드 | AWS 인프라 비용 | AWS SAA 외 |
  
 ---
  
 ## 🏆 Awards & Publications
  
-### 🥇 IEEE Big Data Cup 2026 — CarbonGlobe AI Emulation Challenge
+### 🏅 IEEE Big Data Cup 2026 — CarbonGlobe AI Emulation Challenge
  
-> **개인(solo) 참가 · 288팀 중 [공식 최종 7위](https://github.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026/blob/main/docs/CarbonGlobe_Final_Results_2026.pdf)**
+> **Top-8 Winner** ([288팀 중 최종 7위](https://github.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026/blob/main/docs/CarbonGlobe_Final_Results_2026.pdf)) · 개인 참가
  
 - 장기 산림 예측(Long-Horizon Forest Emulation) 과제에서 **모델 설계 · 학습 · 평가 · 추론 전 과정**을 단독 수행
 - 📂 솔루션 저장소: [CarbonGlobe-IEEE-BigDataCup-2026](https://github.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026) *(재현 코드·체크포인트 공개 준비 중)*

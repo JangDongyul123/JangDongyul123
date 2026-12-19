@@ -8,7 +8,7 @@
 **Bridging AI research and real-world software engineering.**  
 *A software engineer combining hands-on industry experience with independent AI research.*
 
-[![IEEE Big Data Cup 2026](https://img.shields.io/badge/🏆%20IEEE%20Big%20Data%20Cup%202026-7th%20of%20288%20teams-0A66C2?style=for-the-badge)](https://github.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026)
+[![IEEE Big Data Cup 2026](https://img.shields.io/badge/🏆%20IEEE%20Big%20Data%20Cup%202026-Top--8%20Winner%20%287th%29-0A66C2?style=for-the-badge)](https://github.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026)
 ![IEEE BigData 2026](https://img.shields.io/badge/📄%20IEEE%20BigData%202026-Single--author%20Paper-00629B?style=for-the-badge)
 ![Experience](https://img.shields.io/badge/💼%20Industry-~3%20yrs-555?style=for-the-badge)
 
@@ -24,16 +24,16 @@
 
 | 🏆 Award | 📄 Paper | 💼 Experience | 💰 Impact | 📜 Certifications |
 |:---:|:---:|:---:|:---:|:---:|
-| **7th of 288 teams** | **Single-author paper** | **~3 years** | **≈ KRW 4.3M saved** | **3 certifications** |
+| **Top-8 Winner** (7th) | **Single-author paper** | **~3 years** | **≈ KRW 4.3M saved** | **3 certifications** |
 | IEEE Big Data Cup 2026 | IEEE BigData 2026 | Web · Mobile · Cloud | AWS infrastructure costs | incl. AWS SAA |
 
 ---
 
 ## 🏆 Awards & Publications
 
-### 🥇 IEEE Big Data Cup 2026 — CarbonGlobe AI Emulation Challenge
+### 🏅 IEEE Big Data Cup 2026 — CarbonGlobe AI Emulation Challenge
 
-> **Solo participant · [Official final rank](https://github.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026/blob/main/docs/CarbonGlobe_Final_Results_2026.pdf) 7th of 288 teams**
+> **Top-8 Winner** ([7th out of 288 teams](https://github.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026/blob/main/docs/CarbonGlobe_Final_Results_2026.pdf)) · Solo entry
 
 - Owned the **entire pipeline end to end — model design, training, evaluation, and inference** — for long-horizon forest emulation
 - 📂 Solution repository: [CarbonGlobe-IEEE-BigDataCup-2026](https://github.com/JangDongyul123/CarbonGlobe-IEEE-BigDataCup-2026) *(reproduction code and checkpoints being prepared for release)*
